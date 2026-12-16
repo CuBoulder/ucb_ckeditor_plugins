@@ -155,7 +155,7 @@ class JumpMenuElement extends HTMLElement {
 
       .ucb-jump-menu-links li a{
         padding-left: 5px;
-        color: #0277bd !important;
+        color: #1565C0 !important;
         text-decoration: none;
       }
 
