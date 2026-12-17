@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### Changes Blue Link/Button color from #277BD to #1565C0
+  Resolves https://github.com/CuBoulder/tiamat-theme/issues/1903
+---
+
 - ### Update box.css
   Simple CSS addition to stop float on boxes on mobile sizes.
   
